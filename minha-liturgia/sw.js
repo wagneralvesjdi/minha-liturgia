@@ -1,4 +1,4 @@
-const CACHE_NAME = 'minha-liturgia-v94';
+const CACHE_NAME = 'minha-liturgia-v95';
 const APP_SHELL = [
   './',
   './index.html',

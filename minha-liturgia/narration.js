@@ -273,6 +273,11 @@
     if (queueOnItemChange) {
       queueOnItemChange(queueIndex, queueItems.length, queueRepeatDone, queueCurrentItem.repeat);
     }
+    // Atualiza o Media Session a cada passo (não só no início da fila) —
+    // mantém o Android enxergando a sessão de mídia como realmente ativa
+    // passo a passo, em vez de parada desde o início da oração guiada.
+    const stepTitle = (queueCurrentItem.text || 'Minha Liturgia').split(/[.!?\n]/)[0].trim().slice(0, 60);
+    updateMediaSession('playing', stepTitle || 'Minha Liturgia');
     if (queueCurrentItem.audioUrl) speakQueueAudio(queueCurrentItem);
     else speakQueueSpeech(queueCurrentItem.text);
   }
