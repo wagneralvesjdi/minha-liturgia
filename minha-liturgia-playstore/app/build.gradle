@@ -7,7 +7,7 @@ android {
 
     defaultConfig {
         applicationId "com.minhaliturgia.app"
-        minSdkVersion 21
+        minSdkVersion 24
         targetSdkVersion 36
         // versionCode/versionName locais de referência — em publicações via
         // CI (gradle publishBundle), o Gradle Play Publisher ignora estes
