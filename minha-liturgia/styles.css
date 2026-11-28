@@ -1,13 +1,13 @@
 :root {
-  --violet: #D4AF37;
-  --violet-dark: #B8952F;
-  --gold: #F59E0B;
-  --gold-bright: #FFD700;
+  --violet: #A78BDA;
+  --violet-dark: #8868B8;
+  --gold: #D4AF37;
+  --gold-bright: #F0D37A;
   --text-gold: #E8C45A;
-  --bg: #0D2624;
-  --bg-secondary: #123531;
-  --card-bg: #164039;
-  --card-bg-light: #1C4C43;
+  --bg: #1B1228;
+  --bg-secondary: #241A33;
+  --card-bg: #2E2142;
+  --card-bg-light: #3A2B52;
   --text: #FFFFFF;
   --muted: #C9C9D4;
   --border: rgba(255, 255, 255, 0.08);
